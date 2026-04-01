@@ -1,0 +1,28 @@
+.contenedor {
+    display: flex;
+}
+/* Responsive móvil */
+@media (max-width: 600px) {
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .header img {
+        width: 100px;
+    }
+
+    .contenedor {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+h1 {
+    animation: fadeIn 2s ease-in-out;
+}
+
+.contenedor div {
+    animation: slideUp 1.5s ease;
+}
